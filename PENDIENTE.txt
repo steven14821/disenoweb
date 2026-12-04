@@ -1,0 +1,1 @@
+Implementación pendiente: formulario de comprador, persistencia de datos y correo de confirmación al aprobar el pago.
