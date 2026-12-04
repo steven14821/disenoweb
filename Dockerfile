@@ -1,9 +1,7 @@
 FROM php:8.3-cli
 
-RUN apt-get update \
-    && apt-get install -y --no-install-recommends libcurl4-openssl-dev libsqlite3-dev \
-    && docker-php-ext-install pdo_sqlite sqlite3 curl \
-    && rm -rf /var/lib/apt/lists/*
+COPY --from=mlocati/php-extension-installer:latest /usr/bin/install-php-extensions /usr/local/bin/
+RUN install-php-extensions curl pdo_sqlite sqlite3
 
 WORKDIR /var/www/html
 
