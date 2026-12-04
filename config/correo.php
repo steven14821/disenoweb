@@ -25,13 +25,13 @@ const SMTP_HOST = 'smtp.gmail.com';
 /* 3. CUENTA DE ENVÍO -------------------------------------------------------
  *  Debe ser el MISMO correo con el que creaste la contraseña de aplicación.
  */
-const SMTP_USER = 'REEMPLAZAR_CON_TU_CORREO@gmail.com';
-const SMTP_FROM_EMAIL = 'REEMPLAZAR_CON_TU_CORREO@gmail.com';
+const SMTP_USER = 'sanchezsteven292@gmail.com';
+const SMTP_FROM_EMAIL = 'sanchezsteven292@gmail.com';
 const SMTP_FROM_NAME = 'Nodo Store';
 
 /* 4. KEY / CONTRASEÑA DE APLICACIÓN (16 caracteres, sin espacios) ---------- */
-const SMTP_KEY = 'REEMPLAZAR_CON_PASSWORD_DE_APLICACION';
-const SMTP_PASSWORD = 'REEMPLAZAR_CON_PASSWORD_DE_APLICACION';
+const SMTP_KEY = 'txrytangmwsujlsz';
+const SMTP_PASSWORD = 'txrytangmwsujlsz';
 
 /* 5. CIFRADO: 'tls' para 587, 'ssl' para 465 ------------------------------- */
 const SMTP_ENCRYPTION = 'tls';
@@ -39,7 +39,7 @@ const SMTP_ENCRYPTION = 'tls';
 /* 6. CORREO QUE RECIBE LOS MENSAJES ----------------------------------------
  *  Puede ser el mismo Gmail u otro correo tuyo.
  */
-const CORREO_DESTINO = 'REEMPLAZAR_CON_TU_CORREO@gmail.com';
+const CORREO_DESTINO = 'sanchezsteven292@gmail.coms';
 const NOMBRE_DESTINO = 'Nodo Store';
 
 /**
