@@ -1,0 +1,9 @@
+Coloca aquí las imágenes y reemplaza los bloques punteados dentro de index.html:
+
+- portada.jpg      -> fondo de las secciones oscuras (descomenta la regla en el <style>)
+- hero-1.jpg, hero-2.jpg -> "product devices" del hero de Product
+- mouse.jpg, teclado.jpg, audifonos.jpg -> productos
+- paquete.jpg, servicio.jpg, garantia.jpg, envios.jpg, soporte.jpg
+- favicon.ico      -> descomenta el <link rel="icon"> en index.html
+
+Todo el maquetado y los estilos están en index.html; no hay archivos css/ ni js/ separados.

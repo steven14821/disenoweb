@@ -1,0 +1,29 @@
+# Dependencias (instalar con Composer)
+vendor/
+
+# Base de datos local (se genera automáticamente)
+pasarela/datos/pedidos.sqlite
+pasarela/datos/pedidos.sqlite-*
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+
+# Archivos de entorno
+.env
+.env.*
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Node (si se usa en el futuro)
+node_modules/
