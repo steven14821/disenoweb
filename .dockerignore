@@ -1,0 +1,5 @@
+.git
+.gitignore
+.DS_Store
+pasarela/datos/*.sqlite
+pasarela/datos/*.sqlite-*
