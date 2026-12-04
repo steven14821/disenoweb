@@ -1,7 +1,7 @@
 FROM php:8.3-cli
 
 COPY --from=mlocati/php-extension-installer:latest /usr/bin/install-php-extensions /usr/local/bin/
-RUN install-php-extensions curl pdo_sqlite sqlite3
+RUN install-php-extensions curl pdo_sqlite sqlite3 zip
 
 WORKDIR /var/www/html
 
